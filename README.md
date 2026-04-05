@@ -24,10 +24,9 @@ This project presents an interactive HR analytics dashboard designed to analyze 
 
 - Identified key factors contributing to employee attrition  
 - Highlighted high-risk departments with turnover trends  
-- Provided data-driven insights for HR decision-making  
+- Provided data-driven insights for HR decision-making
 
-
-
+---
 
 ## 📷 Dashboard Preview
 
